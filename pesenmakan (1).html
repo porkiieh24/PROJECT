@@ -1,0 +1,57 @@
+<form action="/proses-pesanan" method="POST">
+  <fieldset>
+    <legend>Form Pemesanan Makanan & Minuman</legend>
+    
+    <div>
+      <label for="nama">Nama Pemesan:</label><br>
+      <input type="text" id="nama" name="nama" required minlength="3">
+    </div>
+    <br>
+
+    <div>
+      <label for="telepon">Nomor Telepon:</label><br>
+      <input type="tel" id="telepon" name="telepon" pattern="[0-9]{10,13}" placeholder="Contoh: 081234567890" required>
+    </div>
+    <br>
+
+    <div>
+      <label for="makanan">Pilih Makanan & Porsi:</label><br>
+      <select id="makanan" name="makanan">
+        <option value="">-- Pilih Makanan --</option>
+        <optgroup label="Makanan Berat">
+          <option value="nasgor">Nasi Goreng Spesial</option>
+          <option value="ayam_geprek">Ayam Geprek</option>
+          <option value="mie_ayam">Mie Ayam</option>
+        </optgroup>
+      </select>
+      <input type="number" id="porsi_makanan" name="porsi_makanan" min="1" max="10" value="1">
+    </div>
+    <br>
+
+    <div>
+      <label for="minuman">Pilih Minuman & Porsi:</label><br>
+      <select id="minuman" name="minuman">
+        <option value="">-- Pilih Minuman --</option>
+        <optgroup label="Minuman">
+          <option value="es_teh">Es Teh Manis</option>
+          <option value="jus_jeruk">Jus Jeruk</option>
+          <option value="lemon_tea">Lemon Tea</option>
+        </optgroup>
+      </select>
+      <input type="number" id="porsi_minuman" name="porsi_minuman" min="1" max="10" value="1">
+    </div>
+    <br>
+
+    <div>
+      <label for="catatan">Catatan Tambahan:</label><br>
+      <textarea id="catatan" name="catatan" rows="4" cols="30" placeholder="Misal: Jangan pedas"></textarea>
+    </div>
+    <br>
+
+    <div>
+      <button type="submit">Kirim Pesanan</button>
+      <button type="reset">Reset</button>
+    </div>
+  </fieldset>
+</form>
+
